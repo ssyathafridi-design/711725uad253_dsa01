@@ -124,7 +124,7 @@
     {
       "module_id": "m2-pointers-window",
       "title": "Two pointers and sliding window",
-      "best_percent": null,
+      "best_percent": 42,
       "needed_percent": 60,
       "passed": false
     },
